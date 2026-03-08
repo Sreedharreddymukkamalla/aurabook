@@ -1,0 +1,11 @@
+flutter_native_splash:
+  color: "#FAF9F6"
+  image: "assets/images/logo.png"
+  color_dark: "#1A1A1A"
+  image_dark: "assets/images/logo.png"
+  fullscreen: true
+  android_12:
+    image: "assets/images/logo.png"
+    icon_background_color: "#FAF9F6"
+    image_dark: "assets/images/logo.png"
+    icon_background_color_dark: "#1A1A1A"
